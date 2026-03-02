@@ -1,0 +1,87 @@
+/* *{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.menu{
+    width: 250px;
+    height: 630px;
+    background-color: gray;
+    color: white;
+    padding: 30px;
+    position: fixed;
+}
+.card{
+    padding: 10px;
+    padding-top: 20px;
+}
+.position{
+    position: absolute;
+    left: 270px;
+    color: black;
+    top: 0px;
+    padding: 5px;
+    padding-top: 20px;
+}
+.para{
+    padding-top: 10px;
+    font-weight: 600;
+}
+.img{
+    height: 200px;
+    width: 200px;
+    padding-top: 30px;
+} */
+/* .super{
+    background-color: black;
+    color: white;
+    padding: 10px;
+    position: sticky;
+    top: 0;
+    padding-top: 1000px;
+    display: flex;
+    align-items: end;
+} */
+
+/* .square{
+    height: 100px;
+    width: 100px;
+    background-color: blue;
+    border: 5px solid black;
+    transition-duration: 5s;
+    /* transition-property: all; */
+    /* transition-timing-function: linear;
+
+}
+.square:hover{
+    height: 200px;
+    width: 200px;
+    background-color: aqua;
+    transform: translate(1000px)
+} */
+ .square2{
+    width: 100px;
+    height: 100px;
+    background-color: aqua;
+    border-radius: 50%;
+    animation-duration: 3s;
+    animation-name: circle;
+    position: relative;
+    animation-fill-mode: forwards;
+    animation-iteration-count: infinite;
+ } 
+ @keyframes circle {
+    1%{
+        left: 10px;
+        top: 10px;
+    }
+    100%{
+        width: 400px;
+        height: 400px;
+        background-color: red;
+        left: 10px;
+        top: 10px;
+    }
+    
+ }
